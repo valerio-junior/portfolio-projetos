@@ -1,0 +1,234 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none; /* REMOVE O SUBRINHADO DO LINK */
+}
+
+body {
+    background-color: #16181d;
+}
+
+.container-avatar {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.container-avatar img {
+    width: 100px;
+    border-radius: 50px;
+    margin-bottom: 20px;
+    border: 2px solid #E3646E;
+}
+
+.container-apresentacao {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.apresentacao {
+    font-family: "Inconsolata", monospace;
+    color: #bbc4c8;
+}
+
+.nome-programador {
+    color: #3996db;
+}
+
+.area-trabalho {
+    font-size: 45px;
+    color: #e2e4e9;
+    font-weight: bold;
+    font-family: "Asap", sans-serif;
+}
+
+.informacao-portfolio {
+    color: #787f72;
+    width: 640px;
+    line-height: 1.5;
+    margin-bottom: 40px;
+}
+
+.sessao-tecnologias-estudadas div, .sessao-tecnologias-estudadas {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.imagem-descricao-tecnologia {
+    background-color: #292c34;
+    padding: 10px;
+    border-radius: 30px;
+}
+
+.sessao-tecnologias-estudadas .imagem-descricao-tecnologia p {
+    align-self: center;
+    color: #acc7e3;
+    font-size: 20px;
+    font-weight: 100;
+}
+
+.sessao-tecnologias-estudadas .imagem-descricao-tecnologia img {
+    width: 25px;
+}
+
+.seta-projetos {
+    display: flex;
+    justify-content: center;
+    margin: 100px 0;
+    animation: flutuar 1s ease-in-out infinite;
+}
+
+@keyframes flutuar {
+  0%, 100% {
+    transform: translateY(0); /* Posição original */
+  }
+  50% {
+    transform: translateY(-15px); /* Sobe 15 pixels */
+  }
+}
+
+.texto-projetos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.texto-projetos p {
+    font-size: 28px;
+    font-family: "Asap", sans-serif;
+    color: #e2e4e9;
+    margin-bottom: 40px;
+}
+
+.container-meus-projetos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    width: 90%; /* Ajuste a largura máxima se necessário */
+    max-width: 1200px; /* Evita que os cards fiquem gigantes em telas muito grandes */
+    margin: 0 auto; /* Centraliza a seção inteira na tela */
+    margin-bottom: 50px;
+}
+
+.container-meus-projetos div {
+    background-color: #292c34;
+    padding: 20px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centraliza tudo horizontalmente */
+    text-align: center;  /* Centraliza o texto */
+}
+
+.container-meus-projetos div:hover {
+    border: 1px solid #878ea1;
+}
+
+/* 3. O SEGREDO: Padronize as Imagens */
+.container-meus-projetos img {
+    width: 100%;       /* Ocupa a largura total disponível do card */
+    height: 200px;     /* Define uma altura fixa para todas ficarem iguais */
+    object-fit: cover; /* Faz a imagem preencher o espaço sem esticar/distorcer */
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.container-meus-projetos h3 {
+    color: #e2e4e9;
+    font-family: "Asap", sans-serif;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.container-meus-projetos p {
+    color: #787f72;
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+.container-entrar-em-contato {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: #0d0e11;
+}
+
+
+.container-entrar-em-contato .texto-entrar-em-contato h2 {
+    font-size: 20px;
+    font-weight: 500;
+    font-family: "Asap", sans-serif;
+    color: #3996db;
+    margin-bottom: 40px;
+}
+
+.texto-entrar-em-contato {
+    margin-top: 60px;
+}
+
+.texto-entrar-em-contato p {
+    font-size: 15px;
+    font-weight: 200;
+    font-family: "Asap", sans-serif;
+    color: #3996db;
+    margin-bottom: 40px;
+}
+
+.redes-sociais {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    gap: 15px;
+    background-color: #0d0e11;
+    padding-bottom: 80px;
+}
+
+.redes-sociais div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background-color: #292c34;
+    width: 400px;
+    padding: 12px 24px;      /* Espaçamento interno para parecer um botão */
+    border-radius: 8px;      /* Arredonda as bordas */
+    transition: transform 0.2s; /* Efeito suave ao passar o mouse */
+    cursor: pointer;
+}
+
+.botao-social {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    background-color: #292c34;
+    width: 400px;         /* Largura que você pediu */
+    padding: 15px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.botao-social:hover {
+    background-color: #3d414d;
+    border: 2px solid #3996db;
+    transform: translateY(-3px);
+}
+
+.botao-social img {
+    width: 24px;
+}
+
+.botao-social p {
+    color: #acc7e3;
+    font-family: "Asap", sans-serif;
+    font-size: 18px;
+    margin: 0; /* Remove margens que podem desalinhá-lo verticalmente */
+}
